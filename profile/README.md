@@ -60,6 +60,8 @@ Or ask Bidsy for a full read. Here he finds a coin whose developer has already l
 
 Known traders and callers are already in there with their wallets. Add your own, up to 200, and hear about it when one of them buys. See their trades marked on the chart, right where they got in and where they left.
 
+Not sure a wallet is worth following? Ask Bidsy. He'll go through what it's made and lost over the last 30 days, what it's holding now, and tell you straight if it's really performing or just got lucky once.
+
 ## Everything you trade, together
 
 Memecoins and majors, bonding curves and big pools, all from the same panel. Buy from one wallet or many at once. Set a limit, a breakout, a ladder of exits or a trailing stop, and walk away. They keep working when Bids is closed.
@@ -90,6 +92,6 @@ Bids is live in private beta on Solana and seven other chains. Bidsy is built an
 
 Come and see it: **hello@bids.trade**
 
-**[bids.trade](https://bids.trade)** · [Docs](https://bids.trade/docs) · [X](https://x.com/bidstrade)
+**[bids.trade](https://bids.trade)** · [Watch the demo](https://drive.google.com/file/d/1PQuzihKoSkAEkBdLU-vzvzclShIEpb8B/view) · [X](https://x.com/bidstrade)
 
 <sub>The chat is an example with a made up trader, and the pictures show a demo account. Bidsy is a coach, not a promise of profit. Trade studies use one day of pump.fun trades on Solana, with data from pumpdata.fun (CC BY 4.0). Our main code is private.</sub>
