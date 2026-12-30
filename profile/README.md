@@ -1,4 +1,4 @@
-![Bids](images/banner.png)
+![Bids: making traders better](images/making-traders-better.png)
 
 # Bids
 
